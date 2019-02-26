@@ -19,7 +19,6 @@ People who are best suited for you, not just anyone. They have events for users 
 
 - Male-Female
 - Female-Male
-- 
 
 # User actions
 - Login/Register
