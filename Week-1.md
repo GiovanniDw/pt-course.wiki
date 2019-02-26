@@ -23,13 +23,13 @@ People who are best suited for you, not just anyone. They have events for users 
 # User actions
 - Login/Register
 - Edit Profile
- - Add/Remove pictures
- - Personal Info/Interests
+   - Add/Remove pictures
+   - Personal Info/Interests
 -Upgrade account
 -Messages
- -Sending
- -Recieving
- -Pictures
+   -Sending
+   -Recieving
+   -Pictures
  
 # Playful user interactions
 - Swipe
