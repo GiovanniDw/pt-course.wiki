@@ -4,10 +4,10 @@
 You see 1 person at a time, and start wiping people to left or right.
 ## Happn
 People who are nearby show up, it is possible to like them or ignore. 
-##
+## theinnercircle
+People who are best suited for you, not just anyone. They have events for users in RL
+ 
 
-
-***
 
 
 # User intentions
@@ -26,6 +26,11 @@ People who are nearby show up, it is possible to like them or ignore.
 - Edit Profile
  - Add/Remove pictures
  - Personal Info/Interests
+-Upgrade account
+-Messages
+ -Sending
+ -Recieving
+ -Pictures
  
 # Playful user interactions
 - Swipe
