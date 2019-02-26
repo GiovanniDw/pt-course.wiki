@@ -1,15 +1,15 @@
 # Competitor analysis
-|Site|USP|OSP|
+|Site|Main Function|OSP|
 | ---- |---|---|
-| Tinder| | |
-| Happn| | |
+| Tinder| Swipe 1 at a time | |
+| Happn | See who is around | |
 | Tinder| | |
 
 
 ***
 
 
-# Define user intentions
+# User intentions
 
 #User search
 
