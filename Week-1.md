@@ -1,9 +1,10 @@
 # Competitor analysis
-|Site|Main Function|OSP|
-| ---- |---|---|
-| Tinder| Swipe 1 at a time | |
-| Happn | See who is around | |
-| Tinder| | |
+
+## Tinder
+You see 1 person at a time, and start wiping people to left or right.
+## Happn
+People who are nearby show up, it is possible to like them or ignore. 
+##
 
 
 ***
