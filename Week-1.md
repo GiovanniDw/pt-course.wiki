@@ -1,11 +1,11 @@
 # Competitor analysis
 
-- **Tinder**
-You see 1 person at a time, and start wiping people to left or right.
-- **Happn**
-People who are nearby show up, it is possible to like them or ignore. 
-- **theinnercircle**
-People who are best suited for you, not just anyone. They have events for users in RL
+- **Tinder**  
+ You see 1 person at a time, and start wiping people to left or right.
+- **Happn**  
+ People who are nearby show up, it is possible to like them or ignore. 
+- **theinnercircle**  
+ People who are best suited for you, not just anyone. They have events for users in RL
 - **LOVOO**
 
 
