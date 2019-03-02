@@ -14,11 +14,17 @@
 - a Date
 - Meet new people in same area
 - Talk to people with same interests.
+- Long-term relationship
+- Short-term
 
 # User search
 
 - Male-Female
 - Female-Male
+- Male-Male
+- Female-Female
+- Same interests
+
 
 # User actions
 - Login/Register
@@ -26,10 +32,11 @@
    - Add/Remove pictures
    - Personal Info/Interests
 - Upgrade account
-- Messages
+- Messages/Chatting
    - Sending
    - Recieving
    - Pictures
+   - Video Call
  
 # Playful user interactions
 - Swipe
