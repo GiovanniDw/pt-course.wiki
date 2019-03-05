@@ -2,7 +2,7 @@
 ## Registering
 ## Functionalities
 ## Job Stories
-- When[I AM ON A DATING WEBSITE], I want to[MAKE AN ACCOUNT], so I can[SHOW OTHERS WHAT I LIKE AND HOW I AM].
+-  When __i am on a dating website__, I want to __make an account__, so I can __show others what I like and how I am__.
 - When[], I want to[], so I can[].
 - When[], I want to[], so I can[].
 - When[], I want to[], so I can[].
