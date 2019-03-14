@@ -13,4 +13,5 @@
 # Static site
 ## Sitemap
 
+![sitemap](https://github.com/GiovanniDw/pt-course/blob/master/assets/sitemap.png?raw=true)
 ## Sketch wireframes
