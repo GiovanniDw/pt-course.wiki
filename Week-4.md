@@ -19,12 +19,12 @@ I have installed
 # Requirements List
 
 - *Must have*
- - add games
- - remove games
+  - add games
+  - remove games
 - *Should have*
- - Edit profile info
- - edit/upload profile pic 
+  - Edit profile info
+  - edit/upload profile pic 
 - *Could have*
- - Search games
+  - Search games
 - *Won't have*
- - user login
+  - user login
