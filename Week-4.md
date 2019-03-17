@@ -18,13 +18,13 @@ I have installed
 
 # Requirements List
 
-- *Must have*
+- **Must have**
   - add games
   - remove games
-- *Should have*
+- **Should have**
   - Edit profile info
   - edit/upload profile pic 
-- *Could have*
+- **Could have**
   - Search games
-- *Won't have*
+- **Won't have**
   - user login
