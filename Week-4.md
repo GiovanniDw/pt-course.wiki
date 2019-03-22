@@ -12,6 +12,7 @@ I have installed
 - Markdown All in one
 - node-readme
 
+![installed packages](https://github.com/GiovanniDw/pt-course/blob/master/assets/myvscode.png?raw=true)
 
 
 # Usability Test
