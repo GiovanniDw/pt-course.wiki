@@ -6,8 +6,8 @@
  People who are nearby show up, it is possible to like them or ignore. 
 - **theinnercircle**  
  People who are best suited for you, not just anyone. They have events for users in RL
-- **LOVOO**
-
+- **OkCupid**
+When creating an account, anwer some questions. IF all questions answered. you'll see % on what u have in common with other person.
 
 
 # User intentions
