@@ -1,7 +1,8 @@
 # Linting
-I have installed
-- ESLint
-- stylelint
+- Linting is commonly used to enforce consistent 'code quality', - what do we mean by that?
+- What are common tools for 'linting'?
+- How can you implement these tools in your own project?
+- What are the difference between syntax and stylistic errors?
 
 # Extensions
 - Atom keymap
